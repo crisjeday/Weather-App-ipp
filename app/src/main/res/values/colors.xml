@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Tema climático -->
+    <color name="sky_light">#FF87CEEB</color>
+    <color name="sky_blue">#FF4A90D9</color>
+    <color name="sky_dark">#FF1E3A5F</color>
+    <color name="sun_yellow">#FFFFD93D</color>
+    <color name="sun_orange">#FFFF8C42</color>
+    <color name="cloud_white">#FFF0F4F8</color>
+    <color name="rain_blue">#FF5B9BD5</color>
+    <color name="text_dark">#FF1A1A2E</color>
+    <color name="text_light">#FFFFFFFF</color>
+    <color name="card_bg">#CCFFFFFF</color>
+    <color name="gradient_start">#FF1E3A5F</color>
+    <color name="gradient_end">#FF4A90D9</color>
+    <color name="btn_pronostico">#FFFF8C42</color>
+    <color name="btn_listado">#FF4A90D9</color>
+</resources>

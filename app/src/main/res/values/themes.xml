@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.TeclabWeatherApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sky_blue</item>
+        <item name="colorPrimaryDark">@color/sky_dark</item>
+        <item name="colorAccent">@color/sun_yellow</item>
+        <item name="android:statusBarColor">@color/sky_dark</item>
+        <item name="android:navigationBarColor">@color/sky_dark</item>
+    </style>
+
+    <style name="Theme.TeclabWeatherApp" parent="Base.Theme.TeclabWeatherApp" />
+</resources>
